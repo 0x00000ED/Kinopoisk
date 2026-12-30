@@ -19,7 +19,7 @@
             return;
         }
 
-        const container = document.querySelector('[class^="styles_buttonsContainer__"]');
+        const container = document.querySelector('[class^="styles_actions__"]');
 
         //console.log(container);
 
