@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         kinopoisk
 // @namespace    http://tampermonkey.net/
-// @version      0.1
+// @version      0.2
 // @description  kinopoisk смотреть фильмы бесплатно
 // @author       0x00000ED
 // @match        https://www.kinopoisk.ru/*
